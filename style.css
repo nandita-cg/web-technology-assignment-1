@@ -1,0 +1,345 @@
+
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f3ed;
+    color: #44352e;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+header {
+    background: linear-gradient(135deg, #704332, #b66a4c);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+nav {
+    background-color: #493329;
+    text-align: center;
+    padding: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 22px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e9b99e;
+}
+
+
+/* =================================
+   HOME SECTION
+================================= */
+
+.home {
+    background-color: #ffffff;
+    text-align: center;
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 55px 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(80, 50, 35, 0.12);
+}
+
+.home h2 {
+    color: #a65f43;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.home h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #704332;
+}
+
+.home p {
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+
+/* =================================
+   BUTTON
+================================= */
+
+button {
+    background: linear-gradient(135deg, #b66a4c, #704332);
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 25px;
+    font-size: 16px;
+    margin-top: 22px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #493329;
+}
+
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about {
+    text-align: center;
+    padding: 35px 20px 55px;
+}
+
+.about h2 {
+    font-size: 28px;
+    color: #704332;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(80, 50, 35, 0.12);
+}
+
+.card h3 {
+    color: #b66a4c;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 18px;
+}
+
+.card a {
+    color: #a65f43;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* =================================
+   PROFESSIONAL RESUME
+================================= */
+
+.resume-container {
+    background-color: white;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 45px 55px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(80, 50, 35, 0.15);
+    text-align: left;
+    border-top: 6px solid #b66a4c;
+}
+
+
+/* NAME SECTION */
+
+.resume-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #b66a4c;
+}
+
+.resume-header h1 {
+    font-size: 38px;
+    color: #493329;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.resume-header h3 {
+    font-size: 18px;
+    color: #a65f43;
+    margin-bottom: 5px;
+}
+
+.resume-header p {
+    font-size: 15px;
+    color: #66554c;
+}
+
+
+/* RESUME SECTIONS */
+
+.resume-section {
+    margin: 25px 0;
+    text-align: left;
+}
+
+.resume-section h2 {
+    color: #704332;
+    font-size: 19px;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #d9ad98;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+.resume-section h3 {
+    font-size: 17px;
+    color: #a65f43;
+    margin-bottom: 8px;
+}
+
+.resume-section p {
+    font-size: 15px;
+    color: #55453d;
+    margin: 8px 0;
+    line-height: 1.7;
+}
+
+
+/* PERSONAL INFORMATION */
+
+.personal-info {
+    padding: 5px 10px;
+}
+
+.personal-info p {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 10px 0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.personal-info strong {
+    color: #493329;
+    min-width: 145px;
+    flex-shrink: 0;
+}
+
+
+/* SKILLS AND OTHER LISTS */
+
+.resume-section ul {
+    padding-left: 25px;
+}
+
+.resume-section li {
+    font-size: 15px;
+    color: #55453d;
+    margin: 9px 0;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   BIO-DATA PAGE
+================================= */
+
+.home p strong {
+    color: #704332;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: #493329;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .home {
+        margin: 20px;
+        padding: 30px 20px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .resume-container {
+        margin: 15px;
+        padding: 25px 18px;
+    }
+
+    .resume-header h1 {
+        font-size: 30px;
+    }
+
+    .resume-header h3 {
+        font-size: 16px;
+    }
+
+    .resume-section h2 {
+        font-size: 17px;
+    }
+
+    .personal-info p {
+        flex-wrap: wrap;
+        gap: 3px;
+    }
+
+    .personal-info strong {
+        min-width: 125px;
+    }
+
+}
